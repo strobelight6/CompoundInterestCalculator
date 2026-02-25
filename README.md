@@ -1,0 +1,2 @@
+# CompoundInterestCalculator
+Calculate compound interest
